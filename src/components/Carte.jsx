@@ -1,3 +1,4 @@
 export default function Carte({children,className}){
-    return (<div className={`carte ${className}`.trim()}>{children}</div>)
+    const classe = ['carte',className].join(' ')
+    return (<div className={classe}>{children}</div>)
 }

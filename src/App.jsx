@@ -5,7 +5,7 @@ export default function App() {
         <div>
             <Carte><Salut prenom ="Alicia" nom ="Martine" ville="Paris"/></Carte>
             <Carte className={"carte-sombre"}><Salut prenom ="Alice" nom ="Martin" ville="Paris"/></Carte>
-            <Carte className={"carte-glass"}><Salut prenom ="Alice" nom ="Martin" ville="Paris"/></Carte>
+            <Carte className={"carte-glass"}><Salut prenom ="Alice" nom ="Martin" /></Carte>
 
             <Carte className="carte-sombre">
                 <h3>Carte-sombre</h3>
