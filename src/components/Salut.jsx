@@ -1,7 +1,7 @@
-export default function Salut(props){
+export default function Salut({prenom,nom,ville }){
     return (
         <p>
-            Bonjour {props.prenom} {props.nom} ! Bienvenue sur ReactCamp.
+            Bonjour {prenom} {nom} de {ville}! Bienvenue sur ReactCamp.
         </p>
     )
 
