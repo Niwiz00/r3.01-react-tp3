@@ -1,5 +1,7 @@
 import Salut from './components/Salut.jsx';
 import Carte from './components/Carte.jsx';
+import FicheMembre from './components/FicheMembre.jsx';
+import { members } from './data/members.js';
 export default function App() {
     return (
         <div>
@@ -14,6 +16,7 @@ export default function App() {
             <Salut prenom ="Bob" nom ="Leroy" ville="Tour"/>
             </Carte>
             <Carte>teste</Carte>
+            <FicheMembre membre={members[0]} />
         </div>
     )
 }
